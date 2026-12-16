@@ -1,6 +1,7 @@
+package condicionais;
 import java.util.Scanner;
 
-public class positivos_negativos {
+public class PositivosNegativos {
     public static void main(String [] args){
         Scanner sc = new Scanner(System.in);
 

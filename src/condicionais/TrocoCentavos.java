@@ -1,6 +1,7 @@
+package condicionais;
 import java.util.Scanner;
 
-public class trocando_troco {
+public class TrocoCentavos {
     public static void main(String []args){
         Scanner sc = new Scanner(System.in);
         

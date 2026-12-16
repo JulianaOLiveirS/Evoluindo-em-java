@@ -1,7 +1,8 @@
+package condicionais;
 
 import java.util.Scanner;
 
-public class diasSemanaSwitch {
+public class DiasSemanasSwitch {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
