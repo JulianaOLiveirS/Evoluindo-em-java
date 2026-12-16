@@ -1,18 +1,27 @@
-## Getting Started
+# Meus estudos em Java
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Repositório para guardar meus códigos base, registrar o que aprendo em Java e acompanhar minha evolução na linguagem.
 
-## Folder Structure
+## Sobre mim
 
-The workspace contains two folders by default, where:
+Estudante de TI, em busca de estágio em Java e banco de dados.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Conteúdos
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- [x] Entrada de dados com `Scanner`
+- [ ] Condicionais e laços
+- [ ] Arrays e listas
+- [ ] Orientação a objetos
+- [ ] Tratamento de exceções
+- [ ] Conexão com banco de dados (JDBC)
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Estrutura
 
-## Dependency Management
+- `src/`: códigos-fonte
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Como executar
+
+1. Instale o JDK.
+2. Clone este repositório.
+3. Abra a pasta no VS Code (com o Extension Pack for Java).
+4. Abra o arquivo desejado e clique em **Run**.
